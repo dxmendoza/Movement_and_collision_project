@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\damia\\My project (1)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CE1FEE-67BE-6533-73AA-CC578BE80DCD}|Assembly-CSharp.csproj|C:\\Users\\damia\\My project (1)\\assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CE1FEE-67BE-6533-73AA-CC578BE80DCD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CE1FEE-67BE-6533-73AA-CC578BE80DCD}|Assembly-CSharp.csproj|c:\\users\\damia\\my project (1)\\assets\\scripts\\clearcounter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CE1FEE-67BE-6533-73AA-CC578BE80DCD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\clearcounter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1CE1FEE-67BE-6533-73AA-CC578BE80DCD}|Assembly-CSharp.csproj|C:\\Users\\damia\\My project (1)\\assets\\scripts\\playeranimator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1CE1FEE-67BE-6533-73AA-CC578BE80DCD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playeranimator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClearCounter.cs",
+              "DocumentMoniker": "C:\\Users\\damia\\My project (1)\\Assets\\Scripts\\ClearCounter.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ClearCounter.cs",
+              "ToolTip": "C:\\Users\\damia\\My project (1)\\Assets\\Scripts\\ClearCounter.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ClearCounter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-08-13T06:57:11.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerAnimator.cs",
+              "DocumentMoniker": "C:\\Users\\damia\\My project (1)\\Assets\\Scripts\\PlayerAnimator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerAnimator.cs",
+              "ToolTip": "C:\\Users\\damia\\My project (1)\\Assets\\Scripts\\PlayerAnimator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerAnimator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPMSURBVEhL7ZRNaBRnGMf/77uzM\u002BuymcVtdhPXTQV3D7LSikKxWApDKUgvHqw74q3Qg0gPFT2IhkJz6C1N8ZAcqiD1JJscChXbBBNXSNgaoqHE\u002BBFn0\u002Bxm2GQzutmdnXzMZt737aFuQKG055Lf6Tk8/\u002BfP88ED7PC/h7SCubk5pa7UE1PFKWX0xSiMZQNO04Esy0hFUpBl2Rr6csgCgLJdjpaqpeiVX6\u002BgVC1ZdzJ37HAsnLg\u002BdV25kb/hQoVpfG24AEBbBnWlnpCE1CeEyEIgCwlZIpEsISRLKc36iT/Tyg3wQEYSUtbHfVl4yIRj4YQPvj6JS1kAfaIqulq5BABmFme0JXvp1IPSA91yrKjjOggHwpAlGRKVIFEJIOg5\u002B/HZ/gAPZEaMkcyjxUfaXeMuVtdXc3vDe2e1/Zr\u002BzHoWfWg\u002BtCihgyAYLHxTyEkA8NJ5qVXXq1\u002BN/zmOkBLCoc5D7uHEYTMWirkEBKZtYnNr0wryoMooO16ulw9OFCfQcBvggh\u002Bs2JWue4V76trWGoQQqiDiOAF5AiDnA4DYpzFtobqgOa4Dbb\u002BGk\u002B\u002BdLAbl4AXP836EwGCtWRsklEwe2XfEcjad39uD7Wq6I/3BbGUWDbfx05n3zwyc\u002B\u002Bjch4yzyNOVp0UCcoH4yHB1rLouAcDj8mPIfhlxNY6gP5jrbOscEkLkVVW1WrMEgNM4DQDGq/oriwkGxaeAEGKd/\u002BS8AQF3YmEChBAXAgWj27DQWrJpm1jdWMUedQ82tjbut7W19b9dHK8vrVKrJBdri\u002B1mzYTLXAgh2q/mriafW8\u002BV6noVQggFQDL1XSq6beBxD5xzUEr/Xug/0LqWMWNM773fiyV7CYwz/dYft/ou/XKpa2RuBJzzhID4Hh4yaBnEQjGElBAqjQrmq/Nv192GUWZT0OF4OD57bN8xhJQQKKGzHW0dw1pSs5PvJEEIsQnIiKDiCQBIAHAgdgBMMJg1E0KI9ss/X04fffcoIqEIms0mik4RTtOx4mrcAjBg1SySiqRi0\u002BVp1DfrQ7e/uP0bo6zrWv5aaro8XYCHHwo9BWPb4ET6BFbWVnBz6iYkKulccI1SCiooqI\u002BCcgoZ8gCAAQBQqJJljOWooCCUrKiqalu2dREcCjy4JEIWW10TAMi/yGvLjeVT\u002BWJer23UoltsC7uDuxGQAvD7/JAlGRDo6f6s\u002B9uW8L\u002By/YtGZ0aTwif6JkuTqfH5cSw3liEgEN4VRjqWRtAfHOj9vLf/Tfm/s/2LXMU1Pe5dpILqjDOdCaZzwXXiER0cun\u002BXP/umdIcdXvMX9CTHFwZwxFMAAAAASUVORK5CYII=",
+              "WhenOpened": "2023-08-13T06:56:47.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\damia\\My project (1)\\Assets\\Scripts\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player.cs",
+              "ToolTip": "C:\\Users\\damia\\My project (1)\\Assets\\Scripts\\Player.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAIwHQAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-08-13T06:54:16.685Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
